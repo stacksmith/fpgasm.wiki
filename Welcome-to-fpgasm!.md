@@ -5,7 +5,7 @@ You can't wait to build bare-metal FPGA circuits.
 
 **fpgasm** in a nutshell
 ------------------------
-This is a basic tool thats allows you to define and instantiate modules.  Each [module](http://github.com/stacksmith/fpgasm/wiki/Module) contains [instances](http://github.com/stacksmith/fpgasm/wiki/Module) of other modules, along with [location](http://github.com/stacksmith/fpgasm/wiki/Location) and [Wiring](http://github.com/stacksmith/fpgasm/wiki/Wiring) information.  That's pretty much it.  Eventually, your 'top' module solves your problem.
+This is a basic tool thats allows you to define and instantiate modules.  Each [module](http://github.com/stacksmith/fpgasm/wiki/Module) contains [instances](http://github.com/stacksmith/fpgasm/wiki/Module) of other modules, along with [location](http://github.com/stacksmith/fpgasm/wiki/Location) and [Wiring](http://github.com/stacksmith/fpgasm/wiki/Wiring) information.  Eventually, your 'top' module solves your problem.  That's pretty much it - no expressions, no logical operators, no loops.
 
 There is a little more to it.  Each module exposes "input" and "output" pins (that later will be wired up).  And there is a way to parametrize modules so that different instances of, say, a LUT, can initialize it with different values to create your logic.
 
