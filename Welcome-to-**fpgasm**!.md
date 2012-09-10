@@ -1,5 +1,3 @@
-## Welcome to **fpgasm**!
-
 Also welcome to the bleeding edge. The syntax is stable, so your code should require no changes as the compiler is updated. The code and some test projects are in the download are.  See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents).
 
 In the meantime, see [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote **fpgasm**.  And look below for a glimpse of **fpgasm**.
