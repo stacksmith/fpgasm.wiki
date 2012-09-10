@@ -8,4 +8,4 @@ An assembler allows you to create optimal code; FPGAsm allows you to create incr
 
 Using FPGAsm is a very different experience compared to other HDLs.  It is a craft, and perhaps an art.  I sincerely hope that you get as much joy from using FPGAsm as I do, and perhaps contribute to our open source community. 
 
-See the [Home](http://github.com/stacksmith/fpgasm/wiki)[Home] page for **FPGAsm in a nutshell** or proceed to Documentation [Table Of Contents]
+See the [Home](http://github.com/stacksmith/fpgasm/wiki) page for **FPGAsm in a nutshell** or proceed to Documentation [Table Of Contents]
