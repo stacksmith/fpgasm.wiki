@@ -1,11 +1,11 @@
-Welcome to the fpgasm wikiWelcome to FPGAsm!
+## Welcome to **fpgasm**!
 
-Also welcome to the bleeding edge. The syntax is stable, so your code should require no changes as the compiler is updated. The code and some test projects are in the download are.  See [What is this] and [Getting Started]; also, [Legal Notes].  Also see the Documentation [Table Of Contents].
+Also welcome to the bleeding edge. The syntax is stable, so your code should require no changes as the compiler is updated. The code and some test projects are in the download are.  See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents).
 
-In the meantime, see [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote FPGAsm.  And look below for a glimpse of FPGAsm.
+In the meantime, see [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote **fpgasm**.  And look below for a glimpse of **fpgasm**.
 
-FPGAsm in a nutshell
---------------------
+**fpgasm** in a nutshell
+------------------------
 This is a basic tool thats allows you to define and instantiate modules.  Each [Module] contains [Instance]s of other modules, along with [Location] and [Wiring] information.  That's pretty much it.  Eventually, your 'top' module solves your problem.
 
 There is a little more to it.  Each module exposes "input" and "output" pins (that later will be wired up).  And there is a way to parametrize modules so that different instances of, say, a LUT, can initialize it with different values to create your logic.
