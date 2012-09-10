@@ -12,7 +12,7 @@ Like chess, the moves are few and simple.  The game has infinite possibilities.
 Each module exposes "input" and "output" pins (that later will be wired up).  And there is a way to parametrize modules so that different instances of, say, a LUT, can initialize it with different values to create your logic.
 
 Here is a simple example of a module.  This module defines 4 pushbuttons on my Digilent Spartan S3 board:
-
+```ruby
 	//================================    
 	// Digilent Spartan S3 Demo board
 	// 4 pushbuttons
@@ -27,6 +27,7 @@ Here is a simple example of a module.  This module defines 4 pushbuttons on my D
 	  button3 InSimple loc:L14;
 	  wire his OUT to my OUT[3] ; //now his refers to button3
 	}
+```
 Note the wiring syntax.  Module **InSimple**, a simple input port, declares a pin **OUT**.  So we literally wire the instance's **OUT** pin to our own output pin.  You can optionally use the posessive **'s** to make your code more readable.  The module's own pins are called **my** or **our**.  **His** (or **her**) refers to the last instance declared, for convenience.
 
 
