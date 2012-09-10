@@ -1,11 +1,11 @@
-You can't wait to build bare-metal FPGA circuits. 
-* Read **fpgasm** in a nutshell (bottom of this page)
+You can't wait to build bare-metal FPGA circuits, so
+* Read **fpgasm in a nutshell** below
 * See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents).
 * Read [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote **fpgasm**.  
 
 **fpgasm** in a nutshell
 ------------------------
-This is a basic tool thats allows you to define and instantiate modules.  Each [module](http://github.com/stacksmith/fpgasm/wiki/Module) contains [instances](http://github.com/stacksmith/fpgasm/wiki/Module) of other modules, along with [location](http://github.com/stacksmith/fpgasm/wiki/Location) and [Wiring](http://github.com/stacksmith/fpgasm/wiki/Wiring) information.  Eventually, your 'top' module solves your problem.  That's pretty much it - no expressions, no logical operators, no loops.
+This is a basic tool thats allows you to define and instantiate circuits called modules.  Each [module](http://github.com/stacksmith/fpgasm/wiki/Module) contains [instances](http://github.com/stacksmith/fpgasm/wiki/Module) of other modules, along with [location](http://github.com/stacksmith/fpgasm/wiki/Location) and [Wiring](http://github.com/stacksmith/fpgasm/wiki/Wiring) information.  Eventually, your 'top' module solves your problem.  That's pretty much it - no expressions, no logical operators, no loops.
 
 There is a little more to it.  Each module exposes "input" and "output" pins (that later will be wired up).  And there is a way to parametrize modules so that different instances of, say, a LUT, can initialize it with different values to create your logic.
 
@@ -28,20 +28,20 @@ Here is a simple example of a module.  This module defines 4 pushbuttons on my D
 Note the wiring syntax.  Module **InSimple**, a simple input port, declares a pin **OUT**.  So we literally wire the instance's **OUT** pin to our own output pin.  You can optionally use the posessive **'s** to make your code more readable.  The module's own pins are called **my** or **our**.  **His** (or **her**) refers to the last instance declared, for convenience.
 
 
-**loc:M13** is a simple **name:value** asignment for the instance.  It implies an absolute location.  Because of that, only one instance of Buttons is possible.  We can invoke it so:
+**loc:M13** is a simple **name:value** asignment for the instance.  In this case, we are setting the instance's location.  Now, we can use the module **Buttons** as an instance inside another module:
 
 	//
 	Top() {
 	  buttons Buttons;
 	}
 
-Imagine a similar module called **Leds**, with four LEDs, exposing four input pins.  We can wire it up like this:
+Imagine module similar to Buttons called **Leds**, with four LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
 
 	//
 	Top() {
 	  button Buttons;
 	  led Leds;
-	  wire button OUT[0:3] to his IN[0:3];   //his refers to led
+	  wire button OUT[0:3] to led IN[0:3];   //'s are optional
 	}
 
 This is an actual circuit that lights leds when buttons are pressed.
@@ -53,7 +53,7 @@ Now let me show you how to use parameters.  Let's revisit the Buttons module def
 	// 4 pushbuttons
 	//================================
 	Buttons() output:(OUT[4] ) {
-	  button0 InSimple loc:M13 std:LVTTL;
+	  button0 InSimple loc:M13 std:LVTTL; //InSimple exposes parameter 'std'
 	  wire his OUT to my OUT[0] ;
 	  button1 InSimple loc:M14 std:LVTTL;
 	  wire his OUT to my OUT[1] ;
@@ -70,7 +70,7 @@ Now the buttons will be instantiated to support **LVTTL** io standard.  To make 
 	// 4 pushbuttons
 	//================================
 	Buttons(level) output:(OUT[4] ) {
-	  button0 InSimple loc:M13 std:!level!;
+	  button0 InSimple loc:M13 std:!level!; //pass on our level to InSimple's std
 	  wire his OUT to my OUT[0] ;
 	  button1 InSimple loc:M14 std:!level!;
 	  wire his OUT to my OUT[1] ;
@@ -84,7 +84,7 @@ Now we will need to set **level** parameter when instantiating **Buttons** like 
 
 	//
 	Top() {
-	  button Buttons level:LVTTL;
+	  button Buttons level:LVTTL; //pass on LVTTL to Buttons' level
 	  led Leds;
 	  wire button's OUT[0:3] to led's IN[0:3];
 	}
@@ -96,7 +96,7 @@ Not setting level is considered an error.  To make it optional, we can introduce
 	  button0 InSimple loc:M13 std:!level!;
 	  ...
 
-Now we can explicitly set the **level** or default to **LVTTL** without setting it.
+Now we can explicitly set the **level** or default to **LVTTL** without setting it.  (InSimple does this with **std** which is why we didn't have to set it in the first example).
 
 
 	//
@@ -104,6 +104,6 @@ Now we can explicitly set the **level** or default to **LVTTL** without setting 
 	    or
 	  button Buttons;  //defaults to LVTTL
 
-
+Now you know pretty much all the "chess moves".  To learn to play, follow some examples in **fpgasm-test** repo.
 
 
