@@ -4,7 +4,7 @@ Module
 
 Modules are units of FPGAsm code.  A module definition consists of the module header and the body.
 
-    <name>(<paramnames>) [input:(<inpins>)] [output:(<outpins>)] {
+    <name>(<paramnames>) [input[:](<inpins>)] [output[:](<outpins>)] {
     ...instances...
     ...wires...
     }
@@ -17,4 +17,8 @@ Instances of this type have to set the values of all parameters that do not have
 **inpins** and **outpins** are comma-separated names of input and output pins, respectively.  Modules that do not have any inputs may omit the entire input:(..) clause, same goes for outputs.  The top module, for example, has no input or output pins as its sole purpose is to contain other modules and not be instantiated inside other modules.
 
 Inside the module body there are instance declarations and wiring connecting the pins of the module itself and its instances.
+
+Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents)
+[Home](http://github.com/stacksmith/fpgasm/wiki/aaa.-Welcome-to-fpgasm!)
+
 

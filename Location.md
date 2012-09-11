@@ -33,4 +33,8 @@ it will in turn create our submods at xy(10,10) and xy(10,11).
 
 Relative locations will propagate as deep as the hierarchy goes, placing instances at correct FPGA primitive sites.
 
+Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents)
+[Home](http://github.com/stacksmith/fpgasm/wiki/aaa.-Welcome-to-fpgasm!)
+
+
 

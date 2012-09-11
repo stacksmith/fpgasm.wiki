@@ -35,6 +35,8 @@ inside TOP there are two instances of TEST, each containing an instance of LAKE.
 
     top/t2/myinst of type Lake:  pa:0x123  pb:0x1812  pc:"hello Dolly "
 
+Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents)
+[Home](http://github.com/stacksmith/fpgasm/wiki/aaa.-Welcome-to-fpgasm!)
 
 
 

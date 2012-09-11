@@ -22,3 +22,9 @@ A wire may connect an outgoing endpoint to any number of incoming endpoints.  Th
 
     wire my vcc to lut's IN0, lut's IN1, lut's IN2;
     wire his OUT to my IN;
+
+Wire declarations may refer to scalar wires or wire buses (declared as name:width in the appropriate module).  A scalar wire **may** be wired to another scalar wire **or** a bus, in which case it is wired to every wire of a bus.  A bus **must** be wired to another bus of the same width.
+
+Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents)
+[Home](http://github.com/stacksmith/fpgasm/wiki/aaa.-Welcome-to-fpgasm!)
+
