@@ -38,13 +38,14 @@ Note the wiring syntax.  Module **InSimple**, a simple input port, declares a pi
 	  buttons Buttons;
 	}
 
-Imagine module similar to Buttons called **Leds**, with four LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
+Imagine module similar to Buttons called **Leds**, with 8 LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
 
 	//
 	Top() {
 	  button Buttons;
 	  led Leds;
 	  wire button OUT[0:3] to led IN[0:3];   //'s are optional
+	  wire my gnd to led[4:7] //inputs need to be connected, my gnd is GROUND
 	}
 
 This is an actual circuit that lights leds when buttons are pressed.
