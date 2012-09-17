@@ -17,7 +17,7 @@ Here is a simple example of a module.  This module defines 4 pushbuttons on my D
 	// Digilent Spartan S3 Demo board
 	// 4 pushbuttons
 	//================================
-	Buttons() output:( OUT[4] /*Bus of 4 wires*/) {
+	Buttons() output( OUT[4] /*Bus of 4 wires*/) {
 	  button0 InSimple loc:M13; //M13 is the FPGA pin - no ucf files needed.
 	  wire button0's OUT to my OUT[0] ; //We know that InSimple declares an OUT pin
 	  button1 InSimple loc:M14;
@@ -38,13 +38,14 @@ Note the wiring syntax.  Module **InSimple**, a simple input port, declares a pi
 	  buttons Buttons;
 	}
 
-Imagine module similar to Buttons called **Leds**, with four LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
+Imagine module similar to Buttons called **Leds**, with 8 LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
 
 	//
 	Top() {
 	  button Buttons;
 	  led Leds;
 	  wire button OUT[0:3] to led IN[0:3];   //'s are optional
+	  wire my gnd to led[4:7]; //inputs need to be connected, my gnd is GROUND
 	}
 
 This is an actual circuit that lights leds when buttons are pressed.
@@ -55,7 +56,7 @@ Now let me show you how to use parameters.  Let's revisit the Buttons module def
 	// Digilent Spartan S3 Demo board
 	// 4 pushbuttons
 	//================================
-	Buttons() output:(OUT[4] ) {
+	Buttons() output(OUT[4] ) {
 	  button0 InSimple loc:M13 std:LVTTL; //InSimple exposes parameter 'std'
 	  wire his OUT to my OUT[0] ;
 	  button1 InSimple loc:M14 std:LVTTL;
@@ -72,7 +73,7 @@ Now the buttons will be instantiated to support **LVTTL** io standard.  To make 
 	// Digilent Spartan S3 Demo board
 	// 4 pushbuttons
 	//================================
-	Buttons(level) output:(OUT[4] ) {
+	Buttons(level) output(OUT[4] ) {
 	  button0 InSimple loc:M13 std:!level!; //pass on our level to InSimple's std
 	  wire his OUT to my OUT[0] ;
 	  button1 InSimple loc:M14 std:!level!;
