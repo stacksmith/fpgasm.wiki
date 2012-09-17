@@ -1,3 +1,7 @@
+Windows executable
+------------------
+Just put it somewhere visible and use it.
+
 Compile **fpgasm**
 ------------------
 Create an **fpgasm** directory.  Inside it, create two subdirectories called **fpgasm-code** and **fpgasm-test**.  Pull [fpgasm](http://github.com/stacksmith/fpgasm) source into **fpgasm-code** and [fpgasm-test](http://github.com/stacksmith/fpgasm-test).
