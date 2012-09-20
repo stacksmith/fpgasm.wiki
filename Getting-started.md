@@ -11,11 +11,7 @@ To compile, run the **build** script in the **fpgasm-code** directory.  It will 
 Working with **fpgasm**
 -----------------------
 
-**cd** into **fpgasm-test/src/simple** Using your favorite editor, look at the various example files.  You can invoke **fpgasm directly** to output to stdout:
-'''
- fpgasm test01.ham 
-'''
-or specify the output file:
+**cd** into **fpgasm-test/src/simple** Using your favorite editor, look at the various example files.  Invoke like this:
 '''
  fpgasm test01.ham test01.xdl
 '''
