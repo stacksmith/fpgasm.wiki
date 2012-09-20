@@ -18,7 +18,7 @@ Working with **fpgasm**
 Xilinx(R) Tools Integration
 ----------------------------
 
-In order to actually configure an FPGA, you will have to use proprietary tools from Xilinx.  If you already have a running Xilinx installation, great.  If not, you are in for a day of work.  Download and Install Xilinx WebPACK(R) **pre-V14 version** and pay careful attention to the PATH - you may have to source a file to set the PATH.  At the end, you should be able to type **xdl** on the command line and get meaningful output.  Don't bother doing anything else until **xdl** works.
+In order to actually configure an FPGA, you will have to use proprietary tools from Xilinx.  If you already have a running Xilinx installation, great.  If not, you are in for a day of work.  Download and Install Xilinx WebPACK(R) **pre-V14 version** and pay careful attention to the PATH - you may have to source a file to set the PATH.  At the end, you should be able to type **xdl** on the command line and get meaningful output.  Don't bother doing anything else until running **xdl** results in meaningful output.
 
 I would suggest making sure it all works by compiling a demo that came with your board and configuring your fpga with Impact.
 
