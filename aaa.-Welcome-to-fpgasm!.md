@@ -1,6 +1,6 @@
 You can't wait to build bare-metal FPGA circuits, so
 * Read **fpgasm in a nutshell** below
-* See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-ogf-Contents).
+* See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-of-Contents).
 * Read [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote **fpgasm**.  
 
 **fpgasm** in a nutshell
