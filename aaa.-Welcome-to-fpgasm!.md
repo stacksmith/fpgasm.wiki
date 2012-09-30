@@ -1,7 +1,9 @@
-You can't wait to build bare-metal FPGA circuits, so
 * 09/30/2012 **NEW** [xcfg - Visual utility for creating cfg strings]((https://github.com/stacksmith/fpgasm-xcfg)
-* 09/25/2012** Minimal [Verilog support](http://github.com/stacksmith/fpgasm/wiki/Verilog) enabled.
+* 09/25/2012 **NEW**  Minimal [Verilog support](http://github.com/stacksmith/fpgasm/wiki/Verilog) enabled.
 * 09/20/2012 **NEW** [Windows executable at sourceforge.com](http://sourceforge.net/projects/fpgasm/files/)
+
+You can't wait to build bare-metal FPGA circuits, so
+
 * Read **fpgasm in a nutshell** below
 * See [What is this](http://github.com/stacksmith/fpgasm/wiki/What-is-this) and [Getting Started](http://github.com/stacksmith/fpgasm/wiki/Getting-Started); also, [Legal Notes](http://github.com/stacksmith/fpgasm/wiki/Legal-Notes).  Also see the Documentation [Table Of Contents](http://github.com/stacksmith/fpgasm/wiki/Table-of-Contents).
 * Read [my blog at fpgarelated.com](http://www.fpgarelated.com/showarticle/39.php) to see why I wrote **fpgasm**.  
