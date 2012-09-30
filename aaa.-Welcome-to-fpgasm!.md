@@ -14,6 +14,8 @@ This is a basic tool thats allows you to define and instantiate circuits called 
 
 Like chess, the moves are few and simple.  The game has infinite possibilities.
 
+Did I mention it's *fast?*  I have yet to hit 1 second with my code.
+
 Each module exposes "input" and "output" pins (that later will be wired up).  And there is a way to parametrize modules so that different instances of, say, a LUT, can initialize it with different values to create your logic.
 
 Here is a simple example of a module.  This module defines 4 pushbuttons on my Digilent Spartan S3 board:
