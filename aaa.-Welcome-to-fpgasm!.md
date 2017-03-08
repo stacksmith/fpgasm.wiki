@@ -45,7 +45,7 @@ Note the wiring syntax.  Module **InSimple**, a simple input port, declares a pi
 	  buttons Buttons;
 	}
 
-Imagine module similar to Buttons called **Leds**, with 8 LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
+Imagine a module similar to Buttons called **Leds**, with 8 LEDs, exposing a bus of four **input** pins.  We can wire the two together up like this:
 
 	//
 	Top() {
